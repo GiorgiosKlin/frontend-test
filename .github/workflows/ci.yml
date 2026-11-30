@@ -27,8 +27,6 @@ jobs:
         env:
           REACT_APP_BACKEND_URL: https://backend-test-cse7.onrender.com
           BROWSER: none
-# Cypress here tests on the production backend, 
-# because the backend is deployed on Render and we don't have a CI job for the backend yet.
 
   cd:
     runs-on: ubuntu-latest
@@ -39,4 +37,4 @@ jobs:
         uses: johnbeynon/render-deploy-action@v0.0.8
         with:
           service-id: ${{ secrets.RENDER_SERVICE_ID }}
-          api-key:  ${{ secrets.RENDER_API_KEY }}
+          api-key: ${{ secrets.RENDER_API_KEY }}
